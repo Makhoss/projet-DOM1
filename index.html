@@ -1,0 +1,40 @@
+<head>
+  <meta charset="UTF-8">
+  <title>Mon panier</title>
+  <link rel="stylesheet" href="style.css">  
+</head>
+<body>
+   <!-- Conteneur du panier -->
+<div id="cart" data-currency="EUR">
+  <div id="cart-items">
+    <!-- Un item -->
+    <div class="cart-item" data-price="29.99">
+      <div class="item-info">
+        <button class="btn-like" aria-pressed="false" title="J'aime">♡</button>
+        <span class="item-name">T-shirt</span>
+      </div>
+
+      <div class="item-controls">
+        <button class="btn-decrease" aria-label="Réduire quantité">-</button>
+        <input class="item-qty" type="number" min="1" value="1" />
+        <button class="btn-increase" aria-label="Augmenter quantité">+</button>
+      </div>
+
+      <div class="item-price-block">
+        <span class="unit-price">29.99</span> 
+        <span class="item-total">29.99</span>
+      </div>
+
+      <button class="btn-remove" title="Supprimer">Supprimer</button>
+    </div>
+
+   
+
+  <div class="cart-summary">
+    Total : <span id="cart-total">0.00</span>
+  </div>
+</div>
+
+
+  <script src="cart.js"></script> 
+</body>

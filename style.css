@@ -1,0 +1,126 @@
+/* ----- RESET DE BASE ----- */
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+  font-family: Arial, sans-serif;
+}
+
+body {
+  background: #f4f4f9;
+  color: #333;
+  padding: 20px;
+}
+
+/* ----- CONTENEUR PANIER ----- */
+#cart {
+  max-width: 700px;
+  margin: auto;
+  background: #fff;
+  border-radius: 10px;
+  box-shadow: 0 3px 8px rgba(0,0,0,0.1);
+  padding: 20px;
+}
+
+/* ----- ITEM ----- */
+.cart-item {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  border-bottom: 1px solid #ddd;
+  padding: 15px 0;
+}
+
+.cart-item:last-child {
+  border-bottom: none;
+}
+
+.item-info {
+  flex: 1;
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.item-name {
+  font-weight: bold;
+  font-size: 1.1em;
+}
+
+/* ----- BOUTONS LIKE / REMOVE ----- */
+.btn-like {
+  font-size: 20px;
+  cursor: pointer;
+  border: none;
+  background: none;
+  color: #aaa;
+  transition: color 0.3s;
+}
+
+.btn-like.liked {
+  color: red;
+}
+
+.btn-remove {
+  background: #ff4d4d;
+  border: none;
+  color: #fff;
+  padding: 6px 10px;
+  border-radius: 4px;
+  cursor: pointer;
+  transition: background 0.2s;
+}
+
+.btn-remove:hover {
+  background: #e60000;
+}
+
+/* ----- CONTROLES QUANTITE ----- */
+.item-controls {
+  display: flex;
+  align-items: center;
+  gap: 5px;
+}
+
+.item-controls button {
+  width: 28px;
+  height: 28px;
+  border: none;
+  background: #ddd;
+  cursor: pointer;
+  border-radius: 4px;
+  font-size: 16px;
+  transition: background 0.2s;
+}
+
+.item-controls button:hover {
+  background: #bbb;
+}
+
+.item-qty {
+  width: 40px;
+  text-align: center;
+  border: 1px solid #ddd;
+  border-radius: 4px;
+  padding: 3px;
+}
+
+/* ----- PRIX ----- */
+.item-price-block {
+  text-align: right;
+  min-width: 100px;
+}
+
+.item-total {
+  font-weight: bold;
+  display: block;
+  margin-top: 5px;
+}
+
+/* ----- SOMMAIRE ----- */
+.cart-summary {
+  text-align: right;
+  font-size: 1.3em;
+  font-weight: bold;
+  margin-top: 20px;
+}
